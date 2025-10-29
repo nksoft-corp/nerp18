@@ -2,34 +2,34 @@
     :target: https://www.gnu.org/licenses/lgpl-3.0-standalone.html
     :alt: License: LGPL-3
 
-Vista Backend Theme
+NKSoft Nerp Backend Theme
 ===================
-* Vista Backend Theme module for Odoo 18 community editions
+*NKSoft Nerp Backend Theme module for Nerp 18 community editions
 
 License
 -------
 General Public License, Version 3 (LGPL v3).
-(https://www.odoo.com/documentation/user/17.0/legal/licenses/licenses.html)
+(https://www.nerp.com/documentation/user/17.0/legal/licenses/licenses.html)
 
 Configuration
 =============
-- www.odoo.com/documentation/18.0/setup/install.html
+- www.nerp.com/documentation/18.0/setup/install.html
 - Install our custom addon
 
 Company
 -------
-* `Cybrosys Techno Solutions <https://cybrosys.com/>`__
+* `NKSoft Corporation <https://nksoft.com/>`__
 
 Credits
 -------
-* Author : Nihala KP
-           Anfas Faisal K
+* Author : Pallab C
+           Support Team
 
- Contact: odoo@cybrosys.com
+ Contact: info@nksoft.com
 
 Contacts
 --------
-* Mail Contact : odoo@cybrosys.com
+* Mail Contact : info@nksoft.com
 
 Bug Tracker
 -----------
@@ -37,12 +37,12 @@ Bugs are tracked on GitHub Issues. In case of trouble, please check there if you
 
 Maintainer
 ==========
-.. image:: https://cybrosys.com/images/logo.png
-   :target: https://cybrosys.com
+.. image:: https://nksoft.com/images/logo.png
+   :target: https://nksoft.com
 
-This module is maintained by Cybrosys Technologies.
+This module is maintained by NKSoft Technologies.
 
-For support and more information, please visit `Our Website <https://cybrosys.com/>`__
+For support and more information, please visit `Our Website <https://nksoft.com/>`__
 
 Further information
 ===================

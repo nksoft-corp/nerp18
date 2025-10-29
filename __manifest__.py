@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
 #############################################################################
 #
-#    Cybrosys Technologies Pvt. Ltd.
+#    NKSoft Technologies Pvt. Ltd.
 #
-#    Copyright (C) 2024-TODAY Cybrosys Technologies(<https://www.cybrosys.com>)
-#    Author: Cybrosys Techno Solutions(<https://www.cybrosys.com>)
+#    Copyright (C) 2024-TODAY NKSoft Technologies(<https://www.nksoft.com>)
+#    Author: NKSoft Corporation(<https://www.nksoft.com>)
 #
 #    You can modify it under the terms of the GNU LESSER
 #    GENERAL PUBLIC LICENSE (LGPL v3), Version 3.
@@ -20,16 +20,16 @@
 #
 #############################################################################
 {
-    "name": "Vista Backend Theme",
+    "name": "NERP Backend Theme",
     "version": "18.0.1.0.1",
     "category": "Themes/Backend",
-    "summary": "Vista Backend Theme is an attractive theme for backend",
-    "description": """Minimalist and elegant backend theme for Odoo 17, 
+    "summary": "NERP Backend Theme is an attractive theme for backend",
+    "description": """Minimalist and elegant backend theme for Odoo 18, 
      Backend Theme, Theme""",
-    'author': 'Cybrosys Techno Solutions',
-    'company': 'Cybrosys Techno Solutions',
-    'maintainer': 'Cybrosys Techno Solutions',
-    'website': "https://www.cybrosys.com",
+    'author': 'NKSoft Corporation',
+    'company': 'NKSoft Corporation',
+    'maintainer': 'NKSoft Corporation',
+    'website': "https://www.nksoft.com",
     "depends": ['web', 'mail', 'base'],
     "data": [
         'security/ir.model.access.csv',
@@ -41,15 +41,15 @@
     ],
     'assets': {
         'web.assets_backend': {
-            '/vista_backend_theme/static/src/scss/theme.scss',
-            '/vista_backend_theme/static/src/xml/systray_templates.xml',
-            '/vista_backend_theme/static/src/xml/top_bar_templates.xml',
-            '/vista_backend_theme/static/src/js/systray.js',
-            '/vista_backend_theme/static/src/js/chrome/sidebar_menu.js',
+            '/nerp_backend_theme/static/src/scss/theme.scss',
+            '/nerp_backend_theme/static/src/xml/systray_templates.xml',
+            '/nerp_backend_theme/static/src/xml/top_bar_templates.xml',
+            '/nerp_backend_theme/static/src/js/systray.js',
+            '/nerp_backend_theme/static/src/js/chrome/sidebar_menu.js',
         },
         'web.assets_frontend': {
-            '/vista_backend_theme/static/src/scss/login.scss',
-            '/vista_backend_theme/static/src/scss/login.scss',
+            '/nerp_backend_theme/static/src/scss/login.scss',
+            '/nerp_backend_theme/static/src/scss/login.scss',
         },
     },
     'images': [
